@@ -1,5 +1,4 @@
 # SpringAI-TRIP-PLANNER
-===
 
 This project demonstrates how we can use Spring AI's implementation of the `Tool Calling` feature along with `Retrieval Augumented Generation` (RAG) so that we can not only interact 
 with pre-trained models in a secure manner, we can also minimize the 
